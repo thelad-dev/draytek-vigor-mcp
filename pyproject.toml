@@ -3,6 +3,7 @@ name = "draytek-vigor-mcp"
 version = "0.1.0"
 description = "MCP server for DrayTek Vigor 167 DSL diagnostics via SSH"
 readme = "README.md"
+license = "Apache-2.0"
 requires-python = ">=3.11"
 dependencies = [
     "mcp[cli]>=1.0.0",

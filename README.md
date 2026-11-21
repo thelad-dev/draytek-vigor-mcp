@@ -190,3 +190,7 @@ cache/          command_tree.json (generiert, nicht committen)
 ## Lizenz / Gerät
 
 Getestet gegen DrayTek Vigor 167, Firmware **5.2.8**, Host `192.168.167.1`.
+
+## License
+
+Copyright 2026 thelad-dev. Licensed under the Apache License 2.0, see [LICENSE](LICENSE).
