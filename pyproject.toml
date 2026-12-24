@@ -6,12 +6,12 @@ readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
 dependencies = [
-    "mcp[cli]>=1.0.0",
+    "mcp[cli]>=1.0.0,<2",
     "paramiko>=3.4.0",
 ]
 
 [tool.setuptools]
-py-modules = ["server", "vigor_ssh", "discover"]
+py-modules = ["server", "vigor_ssh", "discover", "parsers"]
 
 [project.scripts]
 draytek-vigor-mcp = "server:main"
