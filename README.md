@@ -80,9 +80,9 @@ Eintrag in `~/.cursor/mcp.json` unter `mcpServers` ergänzen:
 {
   "mcpServers": {
     "draytek-vigor": {
-      "command": "/home/ladwein/Workspaces/draytek-vigor-mcp/.venv/bin/python",
-      "args": ["/home/ladwein/Workspaces/draytek-vigor-mcp/server.py"],
-      "cwd": "/home/ladwein/Workspaces/draytek-vigor-mcp"
+      "command": "/pfad/zu/draytek-vigor-mcp/.venv/bin/python",
+      "args": ["/pfad/zu/draytek-vigor-mcp/server.py"],
+      "cwd": "/pfad/zu/draytek-vigor-mcp"
     }
   }
 }
